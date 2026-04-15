@@ -11,24 +11,24 @@ I specialize in creating real-world tools like dashboards, calculators, and clie
 ### BizConnect CRM
 
 A browser-based CRM tool for managing client data locally with a clean dashboard UI.
-🔗 Live Demo: https://kchamelledesigns.github.io/bizconnect-crm/
-💻 Code: https://github.com/kchamelledesigns/bizconnect-crm
+🔗 Live Demo: https://kiwichamellejones.github.io/bizconnect-crm/
+💻 Code: https://github.com/kiwichamellejones/bizconnect-crm
 
 ---
 
 ### Real Estate Calculator
 
 A deal analysis tool that helps real estate investors calculate Maximum Allowable Offer (MAO).
-🔗 Live Demo: https://kchamelledesigns.github.io/real-estate-calculator/
-💻 Code: https://github.com/kchamelledesigns/real-estate-calculator
+🔗 Live Demo: https://kiwichamellejones.github.io/real-estate-calculator/
+💻 Code: https://github.com/kiwichamellejones/real-estate-calculator
 
 ---
 
 ### WeatherWise Dashboard
 
 A responsive weather dashboard using live API data with fallback error handling.
-🔗 Live Demo: https://kchamelledesigns.github.io/weatherwise-dashboard/
-💻 Code: https://github.com/kchamelledesigns/weatherwise-dashboard
+🔗 Live Demo: https://kiwichamellejones.github.io/weatherwise-dashboard/
+💻 Code: https://github.com/kiwichamellejones/weatherwise-dashboard
 
 ---
 
