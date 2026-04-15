@@ -1,16 +1,57 @@
-## Hi there 👋
+# Hi, I’m Kiwi Chamelle 👋
 
-<!--
-**kiwichamellejones/kiwichamellejones** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Front-End Developer focused on building clean, functional web applications using **HTML, CSS, and JavaScript**.
 
-Here are some ideas to get you started:
+I specialize in creating real-world tools like dashboards, calculators, and client management systems that are fast, responsive, and easy to use.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Featured Projects
+
+### BizConnect CRM
+
+A browser-based CRM tool for managing client data locally with a clean dashboard UI.
+🔗 Live Demo: https://kchamelledesigns.github.io/bizconnect-crm/
+💻 Code: https://github.com/kchamelledesigns/bizconnect-crm
+
+---
+
+### Real Estate Calculator
+
+A deal analysis tool that helps real estate investors calculate Maximum Allowable Offer (MAO).
+🔗 Live Demo: https://kchamelledesigns.github.io/real-estate-calculator/
+💻 Code: https://github.com/kchamelledesigns/real-estate-calculator
+
+---
+
+### WeatherWise Dashboard
+
+A responsive weather dashboard using live API data with fallback error handling.
+🔗 Live Demo: https://kchamelledesigns.github.io/weatherwise-dashboard/
+💻 Code: https://github.com/kchamelledesigns/weatherwise-dashboard
+
+---
+
+## 💼 Skills
+
+* HTML5
+* CSS3
+* JavaScript (ES6+)
+* Responsive Design
+* UI/UX Design
+* Git & GitHub
+
+---
+
+## 🎯 Goals
+
+* Build a strong portfolio of real-world web applications
+* Secure remote front-end opportunities
+* Grow into a $100k+ developer role
+
+---
+
+## 📫 Connect With Me
+
+* GitHub: https://github.com/kiwichamellejones
+* Email: kchamelledesigns@gmail.com
